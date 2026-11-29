@@ -869,7 +869,7 @@
 
               <div class="text-[11px] text-slate-500 bg-forestSand px-3 py-2 rounded-xl border border-emerald-100 leading-snug space-y-1">
                 <p><span class="font-semibold text-slate-700">Nguồn ảnh:</span> ${escapeHtml(species.photoSource)} · <span class="font-semibold text-slate-700">Tư liệu:</span> ${escapeHtml(species.dataSource)}</p>
-                ${infoLinkHtml ? <div><span class="font-semibold text-slate-700">Link thông tin:</span> ${infoLinkHtml}</div> : ''}
+                ${infoLinkHtml ? `<div><span class="font-semibold text-slate-700">Link thông tin:</span> ${infoLinkHtml}</div>` : ''}
               </div>
             </div>
           </div>
@@ -929,7 +929,7 @@
       document.getElementById('modal-species-sci').textContent = species.sciName;
 
       const statusBadge = document.getElementById('modal-species-status');
-      statusBadge.className = px-2.5 py-0.5 rounded-full text-xs font-bold border ${species.badgeClass};
+      statusBadge.className = `px-2.5 py-0.5 rounded-full text-xs font-bold border ${species.badgeClass}`;
       statusBadge.textContent = species.statusLabel;
 
       const infoLinkBlock = species.infoUrl
@@ -984,7 +984,7 @@
       `;
 
       document.getElementById('modal-species-source').textContent =
-        Nguồn ảnh: ${species.photoSource} · Tư liệu: ${species.dataSource};
+        `Nguồn ảnh: ${species.photoSource} · Tư liệu: ${species.dataSource}`;
 
       const modal = document.getElementById('species-modal');
       modal.classList.remove('hidden');
@@ -1107,10 +1107,10 @@
         summaryBox.classList.remove('hidden');
 
         document.getElementById('quiz-progress-text').textContent =
-          Hoàn thành ${QUIZ_QUESTIONS.length} / ${QUIZ_QUESTIONS.length};
-        document.getElementById('quiz-score-text').textContent = Điểm: ${quizScore};
+          `Hoàn thành ${QUIZ_QUESTIONS.length} / ${QUIZ_QUESTIONS.length}`;
+        document.getElementById('quiz-score-text').textContent = `Điểm: ${quizScore}`;
         document.getElementById('quiz-final-score').textContent =
-          Bạn đạt ${quizScore}/${QUIZ_QUESTIONS.length} câu trả lời đúng.;
+          `Bạn đạt ${quizScore}/${QUIZ_QUESTIONS.length} câu trả lời đúng.`;
 
         let message = 'Tuyệt vời! Bạn đã nắm vững nhiều kiến thức về động vật quý hiếm Tây Nguyên.';
         if (quizScore === QUIZ_QUESTIONS.length) {
@@ -1130,8 +1130,8 @@
 
       const currentQ = QUIZ_QUESTIONS[quizIndex];
       document.getElementById('quiz-progress-text').textContent =
-        Câu hỏi ${quizIndex + 1} / ${QUIZ_QUESTIONS.length};
-      document.getElementById('quiz-score-text').textContent = Điểm: ${quizScore};
+        `Câu hỏi ${quizIndex + 1} / ${QUIZ_QUESTIONS.length}`;
+      document.getElementById('quiz-score-text').textContent = `Điểm: ${quizScore}`;
       document.getElementById('quiz-question').textContent = currentQ.question;
 
       const feedback = document.getElementById('quiz-feedback');
@@ -1163,7 +1163,7 @@
           const isCorrect = chosenIdx === currentQ.correctIndex;
           if (isCorrect) {
             quizScore += 1;
-            document.getElementById('quiz-score-text').textContent = Điểm: ${quizScore};
+            document.getElementById('quiz-score-text').textContent = `Điểm: ${quizScore}`;
           }
 
           optionsContainer.querySelectorAll('.quiz-option-btn').forEach((optionBtn) => {
@@ -1185,10 +1185,10 @@
           feedback.classList.remove('hidden');
           if (isCorrect) {
             feedback.classList.add('bg-emerald-50', 'border-emerald-200', 'text-emerald-950');
-            feedback.innerHTML = <span class="font-bold">Chính xác!</span> ${escapeHtml(currentQ.explanation)};
+            feedback.innerHTML = `<span class="font-bold">Chính xác!</span> ${escapeHtml(currentQ.explanation)}`;
           } else {
             feedback.classList.add('bg-amber-50', 'border-amber-200', 'text-amber-950');
-            feedback.innerHTML = <span class="font-bold">Chưa chính xác.</span> ${escapeHtml(currentQ.explanation)};
+            feedback.innerHTML = `<span class="font-bold">Chưa chính xác.</span> ${escapeHtml(currentQ.explanation)}`;
           }
 
           nextBtn.disabled = false;
@@ -1281,9 +1281,9 @@
 
         const titleEl = document.getElementById('pledge-thank-title');
         if (nameVal && roleVal) {
-          titleEl.textContent = Cảm ơn ${nameVal} (${roleVal}) đã tham gia cam kết!;
+          titleEl.textContent = `Cảm ơn ${nameVal} (${roleVal}) đã tham gia cam kết!`;
         } else if (nameVal) {
-          titleEl.textContent = Cảm ơn ${nameVal} đã tham gia cam kết!;
+          titleEl.textContent = `Cảm ơn ${nameVal} đã tham gia cam kết!`;
         } else {
           titleEl.textContent = 'Cảm ơn bạn đã tham gia cam kết!';
         }
