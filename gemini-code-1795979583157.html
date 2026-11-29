@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bảo Tồn Động Vật Quý Hiếm Tây Nguyên | Hành Trình Di Sản Sinh Thái</title>
+  <meta name="description" content="Trang thông tin tổng hợp về các loài động vật hoang dã quý hiếm tại khu vực Tây Nguyên, các vườn quốc gia trọng điểm và lời kêu gọi hành động bảo tồn đa dạng sinh học.">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Bảo Tồn Động Vật Quý Hiếm Tây Nguyên">
+  <meta property="og:description" content="Khám phá và chung tay bảo vệ hệ sinh thái rừng Tây Nguyên cùng danh mục động vật nguy cấp và các vườn quốc gia trọng điểm.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1547970810-dc92217686f1?auto=format&fit=crop&w=1200&q=80">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forestDark: '#0a1f14',
+            forestDeep: '#113322',
+            forestGreen: '#1b4d3e',
+            forestAccent: '#2d6a4f',
+            forestLight: '#40916c',
+            forestMint: '#74c69d',
+            forestPale: '#d8f3dc',
+            sandBg: '#faf9f6',
+            warningRed: '#e63946',
+            warningAmber: '#f4a261',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .glass-card {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: #f1f1f1;
+      border-radius: 4px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #2d6a4f;
+      border-radius: 4px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+      background: #1b4d3e;
+    }
+  </style>
+</head>
+<body class="bg-sandBg text-slate-800 font-sans antialiased selection:bg-forestMint selection:text-forestDark flex flex-col min-h-screen">
+
+  <!-- Header Navigation -->
+  <header class="sticky top-0 z-40 bg-forestDark/90 backdrop-blur-md border-b border-emerald-900/50 text-white shadow-lg transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#hero" class="flex items-center space-x-3 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-forestMint to-forestAccent flex items-center justify-center text-forestDark font-bold text-xl shadow-md group-hover:scale-105 transition-transform">
+          🌲
+        </div>
+        <div>
+          <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-white group-hover:text-forestPale transition-colors">Bảo Tồn Tây Nguyên</span>
+          <span class="block text-[10px] text-emerald-300/80 uppercase tracking-widest font-semibold">Tài nguyên &amp; Sinh thái</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center space-x-1 lg:space-x-2">
+        <a href="#tong-quan" class="px-3 py-2 rounded-lg text-sm font-medium text-emerald-100 hover:text-white hover:bg-forestDeep transition-all">Tổng Quan</a>
+        <a href="#danh-sach-loai" class="px-3 py-2 rounded-lg text-sm font-medium text-emerald-100 hover:text-white hover:bg-forestDeep transition-all">Các Loài Quý Hiếm</a>
+        <a href="#vuon-quoc-gia" class="px-3 py-2 rounded-lg text-sm font-medium text-emerald-100 hover:text-white hover:bg-forestDeep transition-all">Vườn Quốc Gia</a>
+        <a href="#trac-nghiem" class="px-3 py-2 rounded-lg text-sm font-medium text-emerald-100 hover:text-white hover:bg-forestDeep transition-all">Trắc Nghiệm</a>
+        <a href="#cam-ket" class="ml-2 px-4 py-2 rounded-xl text-sm font-bold bg-forestMint text-forestDark hover:bg-white transition-all shadow-md">Hành Động</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-grow">
+    <!-- Hero Section -->
+    <section id="hero" class="relative bg-forestDark text-white pt-16 pb-24 lg:pt-24 lg:pb-32 overflow-hidden">
+      <div class="absolute inset-0 z-0 opacity-25 bg-[radial-gradient(#52b788_1px,transparent_1px)] [background-size:16px_16px]"></div>
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold bg-emerald-950/80 border border-emerald-500/30 text-forestPale mb-6">
+          <span class="w-2 h-2 rounded-full bg-forestMint animate-pulse"></span>
+          Bảo tồn Đa dạng Sinh học Đất Tây Nguyên
+        </span>
+        <h1 class="font-display text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-tight max-w-4xl mx-auto">
+          Bảo Tồn Động Vật Quý Hiếm <span class="text-transparent bg-clip-text bg-gradient-to-r from-forestMint via-emerald-200 to-green-300">Tây Nguyên</span>
+        </h1>
+        <p class="mt-6 text-base sm:text-lg lg:text-xl text-emerald-100/90 max-w-3xl mx-auto font-normal leading-relaxed">
+          Tây Nguyên là mái nhà của vô số loài động thực vật nguy cấp mang giá trị bảo tồn toàn cầu. Hãy cùng khám phá, thấu hiểu và chung tay hành động bảo vệ hệ sinh thái đại ngàn.
+        </p>
+        <div class="mt-10 flex flex-wrap justify-center gap-4">
+          <a href="#danh-sach-loai" class="px-7 py-3.5 rounded-2xl bg-forestMint text-forestDark hover:bg-white font-bold text-sm shadow-xl transition-all">
+            Khám phá danh mục loài
+          </a>
+          <a href="#vuon-quoc-gia" class="px-7 py-3.5 rounded-2xl bg-forestDeep/80 border border-emerald-500/40 text-white hover:bg-forestGreen font-semibold text-sm transition-all">
+            Tìm hiểu các Vườn Quốc Gia
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="tong-quan" class="py-16 sm:py-24 bg-white border-b border-emerald-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center mb-16">
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-forestDark tracking-tight">Giá Trị Sinh Thái Tây Nguyên</h2>
+          <p class="mt-4 text-slate-600 text-base leading-relaxed">Vùng đất cao nguyên Nam Trung Bộ sở hữu các sinh cảnh rừng khộp, rừng mưa nhiệt đới núi cao độc đáo với độ đa dạng sinh học vượt trội.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="p-6 rounded-3xl bg-sandBg border border-emerald-100 shadow-xs hover:shadow-md transition">
+            <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-900 flex items-center justify-center font-bold text-2xl mb-4">🌳</div>
+            <h3 class="font-display text-xl font-bold text-forestDark mb-2">Hệ Sinh Thái Rừng Khộp</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Khu vực Yok Đôn bảo tồn rừng khộp rụng lá mùa khô duy nhất tại Việt Nam, làm tổ ấm cho nhiều loài thú hoang dã cỡ lớn.</p>
+          </div>
+          <div class="p-6 rounded-3xl bg-sandBg border border-emerald-100 shadow-xs hover:shadow-md transition">
+            <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-900 flex items-center justify-center font-bold text-2xl mb-4">🐾</div>
+            <h3 class="font-display text-xl font-bold text-forestDark mb-2">Loài Đặc Hữu &amp; Quý Hiếm</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Nơi cư trú cuối cùng của nhiều loài đặc hữu như Chà vá chân xám, Vượn đen má vàng cùng các loài nguy cấp như Bò tót, Voi châu Á.</p>
+          </div>
+          <div class="p-6 rounded-3xl bg-sandBg border border-emerald-100 shadow-xs hover:shadow-md transition">
+            <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-900 flex items-center justify-center font-bold text-2xl mb-4">🛡️</div>
+            <h3 class="font-display text-xl font-bold text-forestDark mb-2">Thách Thức Bảo Tồn</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Sự suy giảm diện tích rừng, nạn săn bắt trái phép và xung đột con người - động vật đòi hỏi các giải pháp bảo vệ khẩn cấp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Species Directory Section -->
+    <section id="danh-sach-loai" class="py-16 sm:py-24 bg-sandBg">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
+          <div>
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-forestDark tracking-tight">Danh Mục Động Vật Quý Hiếm</h2>
+            <p class="mt-2 text-slate-600 text-sm sm:text-base">Các loài động vật hoang dã nằm trong Sách Đỏ Việt Nam và Danh mục đỏ IUCN.</p>
+          </div>
+          <!-- Filter & Search controls -->
+          <div class="flex flex-col sm:flex-row gap-3">
+            <input type="text" id="animal-search" placeholder="Tìm kiếm tên loài..." class="px-4 py-2.5 rounded-xl border border-emerald-200 text-sm focus:outline-none focus:ring-2 focus:ring-forestAccent bg-white">
+            <div class="flex gap-1.5 bg-white p-1 rounded-xl border border-emerald-200" role="group" aria-label="Bộ lọc tình trạng IUCN">
+              <button type="button" data-status="ALL" class="animal-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold transition bg-emerald-800 text-white">Tất cả</button>
+              <button type="button" data-status="CR" class="animal-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold transition bg-white text-slate-700 hover:bg-emerald-50">CR (Rất nguy cấp)</button>
+              <button type="button" data-status="EN" class="animal-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold transition bg-white text-slate-700 hover:bg-emerald-50">EN (Nguy cấp)</button>
+              <button type="button" data-status="VU" class="animal-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold transition bg-white text-slate-700 hover:bg-emerald-50">VU (Sẽ nguy cấp)</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic Grid -->
+        <div id="animals-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Rendered via JavaScript -->
+        </div>
+
+        <div id="animals-empty" class="hidden text-center py-12 bg-white rounded-3xl border border-dashed border-emerald-200 mt-6">
+          <p class="text-slate-500 text-sm">Không tìm thấy loài động vật nào phù hợp với bộ lọc.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- National Parks Section -->
+    <section id="vuon-quoc-gia" class="py-16 sm:py-24 bg-white border-t border-emerald-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center mb-12">
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-forestDark tracking-tight">Các Vườn Quốc Gia Trọng Điểm</h2>
+          <p class="mt-4 text-slate-600 text-sm sm:text-base">Nơi lưu giữ các sinh cảnh tự nhiên và bảo tồn sự sinh tồn của các loài động vật hoang dã Tây Nguyên.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+          <!-- Parks Selector -->
+          <div class="space-y-3" id="parks-list">
+            <!-- Rendered via JavaScript -->
+          </div>
+          <!-- Selected Park Detail Card -->
+          <div class="lg:col-span-2 bg-sandBg rounded-3xl border border-emerald-100 overflow-hidden shadow-sm" id="park-detail-card">
+            <!-- Rendered via JavaScript -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="trac-nghiem" class="py-16 sm:py-24 bg-sandBg border-t border-emerald-100">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <span class="text-xs font-bold tracking-widest text-emerald-800 uppercase">Thử Thách Kiến Thức</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-forestDark tracking-tight mt-1">Trắc Nghiệm Bảo Tồn</h2>
+          <p class="mt-2 text-slate-600 text-sm">Kiểm tra sự hiểu biết của bạn về thế giới động vật hoang dã Tây Nguyên.</p>
+        </div>
+
+        <div class="bg-white rounded-3xl border border-emerald-100 p-6 sm:p-8 shadow-sm" id="quiz-container">
+          <div id="quiz-question-box">
+            <div class="flex justify-between items-center text-xs text-slate-500 font-semibold mb-4">
+              <span id="quiz-progress-text">Câu hỏi 1 / 2</span>
+              <span id="quiz-score-text" class="text-emerald-700">Điểm: 0</span>
+            </div>
+            <h3 id="quiz-question" class="font-display font-bold text-lg sm:text-xl text-forestDark mb-6">Đang tải câu hỏi...</h3>
+            <div id="quiz-options" class="space-y-3">
+              <!-- Options rendered via JavaScript -->
+            </div>
+            <div id="quiz-feedback" class="hidden mt-5 p-4 rounded-2xl text-sm leading-relaxed"></div>
+            <button id="quiz-next-btn" disabled class="mt-6 w-full py-3 rounded-2xl bg-forestAccent text-white font-bold text-sm disabled:opacity-40 hover:bg-forestGreen transition">
+              Câu tiếp theo →
+            </button>
+          </div>
+
+          <div id="quiz-summary-box" class="hidden text-center py-6">
+            <div class="w-16 h-16 bg-emerald-100 text-emerald-800 rounded-full flex items-center justify-center text-3xl mx-auto mb-4">🏆</div>
+            <h3 class="font-display font-extrabold text-2xl text-forestDark">Hoàn Thành Bài Trắc Nghiệm!</h3>
+            <p id="quiz-final-score" class="text-slate-600 text-base mt-2">Tổng điểm của bạn: 0</p>
+            <button id="quiz-retry-btn" class="mt-6 px-6 py-3 rounded-2xl bg-forestAccent text-white font-bold text-sm hover:bg-forestGreen transition">
+              Làm lại bài trắc nghiệm
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conservation Action / Form Section -->
+    <section id="cam-ket" class="py-16 sm:py-24 bg-forestDark text-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="font-display text-3xl sm:text-5xl font-extrabold tracking-tight">Cam Kết Bảo Vệ Thiên Nhiên</h2>
+        <p class="mt-4 text-emerald-100/80 text-sm sm:text-base max-w-2xl mx-auto">
+          Mỗi hành động nhỏ đều góp phần giữ gìn mái nhà chung cho các loài động vật quý hiếm. Hãy đăng ký nhận thông tin và tham gia mạng lưới tình nguyện viên bảo tồn.
+        </p>
+
+        <form id="action-form" onsubmit="event.preventDefault(); alert('Cảm ơn bạn đã đăng ký cam kết bảo tồn!');" class="mt-10 bg-forestDeep/80 p-6 sm:p-8 rounded-3xl border border-emerald-500/30 text-left max-w-xl mx-auto space-y-4 shadow-xl">
+          <div>
+            <label for="user-name" class="block text-xs font-semibold text-emerald-200 mb-1">Họ và tên</label>
+            <input type="text" id="user-name" required placeholder="Nguyễn Văn A" class="w-full px-4 py-3 rounded-xl bg-forestDark/80 border border-emerald-700 text-white placeholder-emerald-800 text-sm focus:outline-none focus:ring-2 focus:ring-forestMint">
+          </div>
+          <div>
+            <label for="user-email" class="block text-xs font-semibold text-emerald-200 mb-1">Địa chỉ Email</label>
+            <input type="email" id="user-email" required placeholder="ban@vi-du.com" class="w-full px-4 py-3 rounded-xl bg-forestDark/80 border border-emerald-700 text-white placeholder-emerald-800 text-sm focus:outline-none focus:ring-2 focus:ring-forestMint">
+          </div>
+          <div>
+            <label for="user-action" class="block text-xs font-semibold text-emerald-200 mb-1">Hành động bạn chọn</label>
+            <select id="user-action" class="w-full px-4 py-3 rounded-xl bg-forestDark/80 border border-emerald-700 text-white text-sm focus:outline-none focus:ring-2 focus:ring-forestMint">
+              <option value="1">Không tiêu thụ các sản phẩm từ động vật hoang dã</option>
+              <option value="2">Lan tỏa thông điệp bảo tồn đến cộng đồng</option>
+              <option value="3">Tham gia các hoạt động tình nguyện sinh thái</option>
+            </select>
+          </div>
+          <button type="submit" class="w-full py-3.5 rounded-xl bg-forestMint text-forestDark font-bold text-sm hover:bg-white transition shadow-lg mt-2">
+            Gửi Cam Kết Bảo Tồn
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-forestDark border-t border-emerald-950 text-emerald-300/70 py-10 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left">
+      <div>
+        <p class="font-bold text-white text-sm">Trang tin Bảo tồn Động vật Quý hiếm Tây Nguyên</p>
+        <p class="mt-1">Nội dung biên soạn phục vụ mục đích giáo dục &amp; nâng cao nhận thức bảo tồn đa dạng sinh học.</p>
+      </div>
+      <p>© 2026 Bảo Tồn Tây Nguyên. Tất cả thông tin được tổng hợp từ IUCN &amp; Sách Đỏ Việt Nam.</p>
+    </div>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div id="species-modal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4 hidden" role="dialog" aria-modal="true" aria-labelledby="modal-species-name">
+    <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl border border-emerald-100 flex flex-col max-h-[90vh]">
+      <div class="p-6 border-b border-slate-100 flex justify-between items-start">
+        <div>
+          <span id="modal-species-status" class="px-2.5 py-0.5 rounded-full text-xs font-bold border">CR</span>
+          <h3 id="modal-species-name" class="font-display font-extrabold text-2xl text-forestDark mt-1">Tên loài</h3>
+          <p id="modal-species-sci" class="text-xs italic text-emerald-800">Tên khoa học</p>
+        </div>
+        <button id="modal-close-btn" aria-label="Đóng cửa sổ chi tiết" class="text-slate-400 hover:text-slate-700 text-2xl font-bold p-1">&times;</button>
+      </div>
+      <div id="modal-species-body" class="p-6 overflow-y-auto custom-scrollbar space-y-4 text-sm text-slate-700">
+        <!-- Content inserted dynamically -->
+      </div>
+      <div class="p-4 border-t border-slate-100 bg-sandBg flex justify-between items-center">
+        <span id="modal-species-source" class="text-[11px] text-slate-500">Nguồn dữ liệu: Sách Đỏ IUCN</span>
+        <button id="modal-done-btn" class="px-5 py-2 rounded-xl bg-forestAccent text-white font-bold text-xs hover:bg-forestGreen transition">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript App Logic -->
+  <script>
+    // Dữ liệu Động vật nguy cấp
+    const SPECIES_DATA = [
+      {
+        id: 'vuon-den-ma-vang',
+        name: 'Vượn Đen Má Vàng',
+        sciName: 'Nomascus gabriellae',
+        status: 'EN',
+        statusLabel: 'Nguy cấp (EN)',
+        badgeClass: 'bg-amber-100 text-amber-900 border-amber-300',
+        summary: 'Loài linh trưởng di chuyển bằng cách chuyền cành cực kỳ linh hoạt, nổi tiếng với tiếng hót vang xa vào buổi sáng sớm.',
+        habitat: 'Rừng thường xanh núi thấp và trung bình tại Kon Tum, Gia Lai, Đắk Lắk.',
+        population: 'Đang suy giảm mạnh do mất sinh cảnh.',
+        traits: 'Lông thân đen tuyền đối với con đực, má có chỏm lông vàng nhạt đặc trưng.',
+        threats: 'Mất rừng, săn bắt làm sinh vật cảnh và dược liệu.',
+        conservation: 'Được bảo vệ nghiêm ngặt tại các Vườn Quốc Gia Kon Ka Kinh và Chư Mom Ray.',
+        image: 'https://images.unsplash.com/photo-1540573133985-778788170485?auto=format&fit=crop&w=800&q=80',
+        fallbackImage: 'https://images.unsplash.com/photo-1540573133985-778788170485?auto=format&fit=crop&w=800&q=80',
+        dataSource: 'IUCN Red List / Sách Đỏ Việt Nam'
+      },
+      {
+        id: 'gau-cho',
+        name: 'Gấu Chó',
+        sciName: 'Helarctos malayanus',
+        status: 'VU',
+        statusLabel: 'Sẽ nguy cấp (VU)',
+        badgeClass: 'bg-yellow-100 text-yellow-900 border-yellow-300',
+        summary: 'Loài gấu nhỏ nhất thế giới với mảng lông màu chữ U nhạt trên ngực và chiếc lưỡi rất dài dùng để lấy mật.',
+        habitat: 'Rừng nhiệt đới lá rộng thường xanh Tây Nguyên.',
+        population: 'Suy giảm do tình trạng săn bắt và bẫy bắt trái phép.',
+        traits: 'Lông ngắn màu đen bóng, màng chân trần giúp trèo cây giỏi.',
+        threats: 'Bẫy bắt lấy mật gấu và thương mại động vật hoang dã.',
+        conservation: 'Nằm trong Danh mục loài nguy cấp, quý, hiếm được ưu tiên bảo vệ.',
+        image: 'https://images.unsplash.com/photo-1589656966895-2f33e7653819?auto=format&fit=crop&w=800&q=80',
+        fallbackImage: 'https://images.unsplash.com/photo-1589656966895-2f33e7653819?auto=format&fit=crop&w=800&q=80',
+        dataSource: 'IUCN Red List'
+      },
+      {
+        id: 'bo-tot',
+        name: 'Bò Tót',
+        sciName: 'Bos gaurus',
+        status: 'VU',
+        statusLabel: 'Sẽ nguy cấp (VU)',
+        badgeClass: 'bg-yellow-100 text-yellow-900 border-yellow-300',
+        summary: 'Loài bò rừng lớn nhất thế giới với cơ bắp cuồn cuộn và "đôi tất" màu trắng ở 4 chân.',
+        habitat: 'Rừng khộp và rừng thưa mở tại Yok Đôn và khu vực giáp biên giới.',
+        population: 'Còn lại các đàn nhỏ phân bố rải rác.',
+        traits: 'Thân hình đồ sộ, sừng cong bọc rãnh, màu lông nâu đen sẫm.',
+        threats: 'Săn bắt lấy thịt/sừng, mất hành lang di chuyển tự nhiên.',
+        conservation: 'Tăng cường tuần tra chống bẫy bắt tại các khu bảo tồn.',
+        image: 'https://images.unsplash.com/photo-1547970810-dc92217686f1?auto=format&fit=crop&w=800&q=80',
+        fallbackImage: 'https://images.unsplash.com/photo-1547970810-dc92217686f1?auto=format&fit=crop&w=800&q=80',
+        dataSource: 'IUCN Red List'
+      },
+      {
+        id: 'cha-va-chan-xam',
+        name: 'Chà Vá Chân Xám',
+        sciName: 'Pygathrix cinerea',
+        status: 'CR',
+        statusLabel: 'Rất nguy cấp (CR)',
+        badgeClass: 'bg-rose-100 text-rose-900 border-rose-300',
+        summary: 'Loài linh trưởng đặc hữu cực kỳ quý hiếm của Việt Nam, mệnh danh là "nữ hoàng linh trưởng" với bộ lông phối màu tinh tế.',
+        habitat: 'Rừng nguyên sinh tập trung ở Kon Tum và Gia Lai.',
+        population: 'Ước tính chỉ còn khoảng dưới 1.000 cá thể ngoài tự nhiên.',
+        traits: 'Mặt màu vàng cam, chòm râu trắng dài, cẳng chân màu xám tro đặc trưng.',
+        threats: 'Mất môi trường sống do suy giảm diện tích rừng và bẫy săn.',
+        conservation: 'Được ưu tiên bảo tồn cao nhất trong các dự án quốc tế.',
+        image: 'https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=800&q=80',
+        fallbackImage: 'https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=800&q=80',
+        dataSource: 'IUCN Red List - Critically Endangered'
+      }
+    ];
+
+    // Dữ liệu Vườn Quốc Gia
+    const PARKS_DATA = [
+      {
+        id: 'yok-don',
+        name: 'Vườn Quốc Gia Yok Đôn',
+        province: 'Đắk Lắk & Đắk Nông',
+        area: '115,545 ha',
+        description: 'Khu bảo tồn hệ sinh thái rừng khộp (rụng lá mùa khô) lớn nhất Việt Nam, nơi sinh sống của Voi Châu Á, Bò Tót và nhiều loài thú quý.',
+        keySpecies: ['Voi Châu Á', 'Bò Tót', 'Chà Vá Chân Xám'],
+        image: 'https://images.unsplash.com/photo-1547970810-dc92217686f1?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        id: 'kon-ka-kinh',
+        name: 'Vườn Quốc Gia Kon Ka Kinh',
+        province: 'Gia Lai',
+        area: '41,780 ha',
+        description: 'Vườn di sản ASEAN với hệ sinh thái rừng nguyên sinh núi cao, là thủ phủ chính của loài Chà Vá Chân Xám.',
+        keySpecies: ['Chà Vá Chân Xám', 'Gấu Chó', 'Vượn Đen Má Vàng'],
+        image: 'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        id: 'chu-mom-ray',
+        name: 'Vườn Quốc Gia Chư Mom Ray',
+        province: 'Kon Tum',
+        area: '56,621 ha',
+        description: 'Nằm ở giáp ranh Việt Nam - Lào - Campuchia, sở hữu độ đa dạng sinh học hàng đầu khu vực Tây Nguyên.',
+        keySpecies: ['Sao La', 'Voi Châu Á', 'Bò Tót'],
+        image: 'https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=800&q=80'
+      }
+    ];
+
+    // Dữ liệu Bài trắc nghiệm
+    const QUIZ_QUESTIONS = [
+      {
+        question: 'Loài động vật linh trưởng nào là đặc hữu cực kỳ quý hiếm chỉ có tại khu vực miền Trung và Tây Nguyên Việt Nam?',
+        options: ['Bò Tót', 'Chà Vá Chân Xám', 'Gấu Chó', 'Voi Châu Á'],
+        correct: 1,
+        explanation: 'Chà Vá Chân Xám (Pygathrix cinerea) là loài linh trưởng đặc hữu của Việt Nam, đang ở mức Rất nguy cấp (CR).'
+      },
+      {
+        question: 'Hệ sinh thái rừng đặc trưng nhất tại Vườn Quốc Gia Yok Đôn là gì?',
+        options: ['Rừng ngập mặn', 'Rừng khộp rụng lá mùa khô', 'Rừng thông núi cao', 'Rừng rêu thượng sơn'],
+        correct: 1,
+        explanation: 'Yok Đôn là Vườn quốc gia duy nhất tại Việt Nam bảo tồn hệ sinh thái rừng khộp đặc trưng vùng Tây Nguyên.'
+      }
+    ];
+
+    // Khởi tạo giao diện và xử lý sự kiện
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Render Danh sách loài động vật
+      const grid = document.getElementById('animals-grid');
+      const searchInput = document.getElementById('animal-search');
+      const emptyState = document.getElementById('animals-empty');
+      let currentFilter = 'ALL';
+
+      function renderAnimals() {
+        const query = searchInput.value.toLowerCase().trim();
+        const filtered = SPECIES_DATA.filter(item => {
+          const matchStatus = currentFilter === 'ALL' || item.status === currentFilter;
+          const matchQuery = item.name.toLowerCase().includes(query) ||
+                             item.sciName.toLowerCase().includes(query) ||
+                             item.habitat.toLowerCase().includes(query);
+          return matchStatus && matchQuery;
+        });
+
+        if (filtered.length === 0) {
+          grid.innerHTML = '';
+          emptyState.classList.remove('hidden');
+          return;
+        }
+
+        emptyState.classList.add('hidden');
+        grid.innerHTML = filtered.map(item => `
+          <div class="bg-white rounded-3xl border border-emerald-100 overflow-hidden shadow-xs hover:shadow-md transition flex flex-col">
+            <div class="relative h-48 bg-slate-100">
+              <img src="${item.image}" alt="${item.name}" onerror="this.src='${item.fallbackImage}'" class="w-full h-full object-cover">
+              <span class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-bold ${item.badgeClass}">
+                ${item.status}
+              </span>
+            </div>
+            <div class="p-5 flex-grow flex flex-col justify-between space-y-3">
+              <div>
+                <h3 class="font-display font-extrabold text-lg text-emerald-950">${item.name}</h3>
+                <p class="text-xs italic text-emerald-700">${item.sciName}</p>
+                <p class="text-xs text-slate-600 mt-2 line-clamp-2">${item.summary}</p>
+              </div>
+              <button onclick="openModal('${item.id}')" class="w-full py-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-900 font-bold text-xs transition">
+                Xem chi tiết →
+              </button>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      // Xử lý bộ lọc nút IUCN
+      document.querySelectorAll('.animal-filter-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          document.querySelectorAll('.animal-filter-btn').forEach(b => {
+            b.classList.remove('bg-emerald-800', 'text-white');
+            b.classList.add('bg-white', 'text-slate-700');
+          });
+          e.target.classList.add('bg-emerald-800', 'text-white');
+          e.target.classList.remove('bg-white', 'text-slate-700');
+          currentFilter = e.target.dataset.status;
+          renderAnimals();
+        });
+      });
+
+      searchInput.addEventListener('input', renderAnimals);
+
+      // 2. Render Vườn Quốc Gia
+      const parksList = document.getElementById('parks-list');
+      const parkCard = document.getElementById('park-detail-card');
+
+      window.selectPark = (index) => {
+        const park = PARKS_DATA[index];
+        document.querySelectorAll('.park-item-btn').forEach((btn, i) => {
+          btn.className = `park-item-btn w-full text-left p-4 rounded-2xl border transition ${i === index ? 'bg-emerald-800 text-white border-emerald-800 shadow-sm' : 'bg-white text-slate-800 border-emerald-100 hover:bg-emerald-50'}`;
+        });
+
+        parkCard.innerHTML = `
+          <div class="relative h-60">
+            <img src="${park.image}" alt="${park.name}" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-4 left-4 right-4 text-white">
+              <h3 class="font-display text-xl font-bold">${park.name}</h3>
+              <p class="text-xs text-emerald-200">Vị trí: ${park.province} · Diện tích: ${park.area}</p>
+            </div>
+          </div>
+          <div class="p-6 space-y-4">
+            <p class="text-sm text-slate-700 leading-relaxed">${park.description}</p>
+            <div>
+              <h4 class="text-xs font-bold text-emerald-900 uppercase tracking-wider mb-2">Loài trọng tâm bảo tồn:</h4>
+              <div class="flex flex-wrap gap-2">
+                ${park.keySpecies.map(s => `<span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-900 text-xs font-semibold">${s}</span>`).join('')}
+              </div>
+            </div>
+          </div>
+        `;
+      };
+
+      parksList.innerHTML = PARKS_DATA.map((park, i) => `
+        <button type="button" onclick="selectPark(${i})" class="park-item-btn w-full text-left p-4 rounded-2xl bg-white border border-emerald-100 text-slate-800 hover:bg-emerald-50 transition">
+          <p class="font-display font-bold text-sm">${park.name}</p>
+          <p class="text-xs text-slate-500">${park.province}</p>
+        </button>
+      `).join('');
+
+      // 3. Logic Quiz & Form Cam kết
+      let currentQ = 0, score = 0;
+      const qBox = document.getElementById('quiz-question-box');
+      const sumBox = document.getElementById('quiz-summary-box');
+      const qText = document.getElementById('quiz-question');
+      const optsBox = document.getElementById('quiz-options');
+      const fbBox = document.getElementById('quiz-feedback');
+      const nextBtn = document.getElementById('quiz-next-btn');
+
+      function loadQuestion() {
+        const q = QUIZ_QUESTIONS[currentQ];
+        document.getElementById('quiz-progress-text').innerText = `Câu hỏi ${currentQ + 1} / ${QUIZ_QUESTIONS.length}`;
+        document.getElementById('quiz-score-text').innerText = `Điểm: ${score}`;
+        qText.innerText = q.question;
+        fbBox.classList.add('hidden');
+        nextBtn.disabled = true;
+
+        optsBox.innerHTML = q.options.map((opt, i) => `
+          <button onclick="answerQuiz(${i})" class="quiz-opt-btn w-full text-left p-3.5 rounded-2xl border border-slate-200 text-sm font-medium hover:bg-emerald-50 transition">
+            ${opt}
+          </button>
+        `).join('');
+      }
+
+      window.answerQuiz = (selected) => {
+        const q = QUIZ_QUESTIONS[currentQ];
+        const isCorrect = selected === q.correct;
+        if (isCorrect) score += 10;
+
+        document.querySelectorAll('.quiz-opt-btn').forEach((btn, i) => {
+          btn.disabled = true;
+          if (i === q.correct) btn.classList.add('bg-emerald-100', 'border-emerald-500', 'text-emerald-950', 'font-bold');
+          else if (i === selected) btn.classList.add('bg-rose-100', 'border-rose-300', 'text-rose-900');
+        });
+
+        fbBox.className = `mt-5 p-4 rounded-2xl text-sm leading-relaxed border ${isCorrect ? 'bg-emerald-50 border-emerald-200 text-emerald-900' : 'bg-rose-50 border-rose-200 text-rose-900'}`;
+        fbBox.innerHTML = `<strong>${isCorrect ? 'Chính xác! 🎉' : 'Chưa đúng! 😅'}</strong> ${q.explanation}`;
+        fbBox.classList.remove('hidden');
+        nextBtn.disabled = false;
+      };
+
+      nextBtn.addEventListener('click', () => {
+        currentQ++;
+        if (currentQ < QUIZ_QUESTIONS.length) {
+          loadQuestion();
+        } else {
+          qBox.classList.add('hidden');
+          sumBox.classList.remove('hidden');
+          document.getElementById('quiz-final-score').innerText = `Tổng điểm: ${score} / ${QUIZ_QUESTIONS.length * 10}`;
+        }
+      });
+
+      document.getElementById('quiz-retry-btn').addEventListener('click', () => {
+        currentQ = 0; score = 0;
+        sumBox.classList.add('hidden');
+        qBox.classList.remove('hidden');
+        loadQuestion();
+      });
+
+      // Modal Xử lý
+      window.openModal = (id) => {
+        const item = SPECIES_DATA.find(s => s.id === id);
+        if (!item) return;
+        document.getElementById('modal-species-name').innerText = item.name;
+        document.getElementById('modal-species-sci').innerText = item.sciName;
+        document.getElementById('modal-species-status').innerText = item.statusLabel;
+        document.getElementById('modal-species-status').className = `px-2.5 py-0.5 rounded-full text-xs font-bold border ${item.badgeClass}`;
+        
+        document.getElementById('modal-species-body').innerHTML = `
+          <img src="${item.image}" alt="${item.name}" onerror="this.src='${item.fallbackImage}'" class="w-full h-56 object-cover rounded-2xl mb-3">
+          <div class="space-y-3 text-sm text-slate-700">
+            <p><strong>Sinh cảnh:</strong> ${item.habitat}</p>
+            <p><strong>Quần thể:</strong> ${item.population}</p>
+            <p><strong>Đặc điểm:</strong> ${item.traits}</p>
+            <p><strong>Mối đe dọa:</strong> ${item.threats}</p>
+            <p><strong>Bảo tồn:</strong> ${item.conservation}</p>
+          </div>
+        `;
+        document.getElementById('modal-species-source').innerText = `Nguồn: ${item.dataSource}`;
+        document.getElementById('species-modal').classList.remove('hidden');
+      };
+
+      document.getElementById('modal-close-btn').onclick = () => document.getElementById('species-modal').classList.add('hidden');
+      document.getElementById('modal-done-btn').onclick = () => document.getElementById('species-modal').classList.add('hidden');
+
+      // Khởi tạo chạy lần đầu
+      renderAnimals();
+      selectPark(0);
+      loadQuestion();
+    });
+  </script>
+</body>
+</html>
